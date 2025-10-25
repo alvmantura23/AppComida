@@ -1,0 +1,16 @@
+/*En general segun las fuentes y color asignadas vamos a asignarle por defecto a todo el contenido webb(body) la fuente roboto, sans serif*/
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+.header__imagen{
+    height: auto;
+    width: 50%;
+}
+
+/*Vemos que ambas etiquetas tienen estilos de letra similares y ambas estan en mayuscula*/
+.label__formulario{
+    text-transform: uppercase;
+    color: #ffffff;
+
+}

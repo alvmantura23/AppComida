@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App-Food</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">  <!-- Fuente Roboto desde Google Fonts -->
+    
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__imagen">
+            <img class="header__imagenLogo--modificacion" src="./img/logo.svg" alt="Logo de delivery">   <!--Logo de delivery-->
+        </div>
+        
+        <nav>
+            <a href="#IniciarSesion">Iniciar secion</a>
+            <a href="#CrearCuenta">Crear Cuenta</a>
+            <a href="#RegistrarRestaurant">Registrar Restaurant</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>   <!--1era Seccion mostrada-->
+            <div>       <!--Div para la estructura GRID-->
+                <div>       <!--Div para el formulario-->
+                    <h2 class="h2__tituloForm">
+                        Encuentra y Pide comida de tu restaurante favorito
+                    </h2>
+
+                    <form>
+                        <div> <!--Para la primera etiqueta y el primer input-->
+                            <label class="label__formulario" for="restaurant">restaurant</label>
+                            <input id="restaurant" type="text" placeholder="Tacos México">
+                        </div>
+                        <div> <!--Para la segunda etiqueta y el segundo input-->
+                            <label class="label__formulario" for="platillo">platillo</label>
+                            <input id="platillo" type="text" placeholder="Pizza, Ensalada, Hamburguesa">
+                        </div>
+                        <button class="button__formulario">
+                            Buscar
+                        </button>
+                    </form>
+                </div>
+
+                <div>   <!--Para la imagen del celular con la moto-->
+                    <img src="./img/dibujo_repartidor.svg" alt="Imagen de Repartidor">
+                </div>
+            </div>
+        </section>
+
+        <section class="funcion">
+			<h2 class="pasos__heading">
+				¿Cómo funciona?
+			<span class="pasos__heading--descripcion">tan fácil como 1,2 y 3</span> <!--Metodología BEM-->
+			</h2>
+					<div class="pasos__grid contenedor">
+						<div class="pasos__paso">
+							<img class="pasos__imagen" src="./img/paso_1.png" alt="imagen paso app" />
+						</div>
+						<div class="pasos__paso">
+							<img class="pasos__imagen" src="./img/paso_2.png" alt="imagen paso app" />
+						</div>
+						<div class="pasos__paso">
+							<img class="pasos__imagen" src="./img/paso_3.png" alt="imagen paso app" />
+						</div>
+					</div>
+		</section>
+    </main>
+
+    <footer class="part-footer">
+        <div> <!--Para el nosotros, navegacion y contacto-->
+            <div class="footer-datos-navegacion">
+
+            </div>
+
+        </div>
+        <p class="p__footer-derechos-reservados">
+                App Comida. Todos los derechos Reservados
+        </p>
+    </footer>
+</body>
+</html>
