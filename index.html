@@ -14,10 +14,10 @@
 <body>
     <header class="header">
         <div class="header__imagen">
-            <img class="header__imagenLogo--modificacion" src="./img/logo.svg" alt="Logo de delivery">   <!--Logo de delivery-->
+            <img src="./img/logo.svg" alt="Logo de delivery">   <!--Logo de delivery-->
         </div>
         
-        <nav>
+        <nav class="header__menuNavegacion">
             <a href="#IniciarSesion">Iniciar secion</a>
             <a href="#CrearCuenta">Crear Cuenta</a>
             <a href="#RegistrarRestaurant">Registrar Restaurant</a>
@@ -53,23 +53,26 @@
             </div>
         </section>
 
-        <section class="funcion">
-			<h2 class="pasos__heading">
-				¿Cómo funciona?
-			<span class="pasos__heading--descripcion">tan fácil como 1,2 y 3</span> <!--Metodología BEM-->
+        <section class="instructions"> <!--La clase ha sido nombrada así para describir lo que se hace en ese contenedor-->
+			<h2 class="instructions__heading">¿Cómo funciona?
+                <span class="instructions__heading--subtitles">tan fácil como 1,2 y 3</span> <!--Metodología BEM-->
 			</h2>
-					<div class="pasos__grid contenedor">
-						<div class="pasos__paso">
-							<img class="pasos__imagen" src="./img/paso_1.png" alt="imagen paso app" />
-						</div>
-						<div class="pasos__paso">
-							<img class="pasos__imagen" src="./img/paso_2.png" alt="imagen paso app" />
-						</div>
-						<div class="pasos__paso">
-							<img class="pasos__imagen" src="./img/paso_3.png" alt="imagen paso app" />
-						</div>
-					</div>
+
+			<div class="instructions__grid--container"> <!--Division para el contenedor grid -->
+				<div class="instructions__img">
+					<img src="./img/paso_1.png" alt="instruction 1"/>
+				</div>
+				<div class="instructions__img">
+					<img src="./img/paso_2.png" alt="instruction 2"/>
+				</div>
+				<div class="instructions__img">
+					<img src="./img/paso_3.png" alt="instruction 3"/>
+				</div>
+			</div>
 		</section>
+
+        
+
     </main>
 
     <footer class="part-footer">

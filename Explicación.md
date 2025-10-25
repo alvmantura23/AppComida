@@ -33,3 +33,7 @@ Los <link> con los enlaces a los fonts deben estar antes de mi enlace a css, par
 # 1. text-transform: <!--Value uppercase para poner el texto en mayuscula-->
 Esta propiedad permite controlar las apariencias del texto como (color, tamaño, espaciado, ...)
 # 2. color <!--Value #ffffff es el color del texto blanco que se definio en los requerimientos-->
+
+### PREGUNTAS:
+Es necesario poner las clases a todas las etiquetas, aun cuando no se llamen a dicha clase en css?
+Example: Line 17 , es necesario ponerle nombre a la clase imagen
